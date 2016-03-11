@@ -1,9 +1,9 @@
 # Cortexsys 3.0 User Guide
 ### February, 2016
 
-![Cortexsys Logo](http://github.com/joncox123/Cortexsys/blob/master/media/cortexsys.jpg)
-![SNL Logo](media/snl.png)
-![DOE Logo](media/doe.png)
+![Cortexsys Logo](https://github.com/joncox123/Cortexsys/blob/master/media/cortexsys.jpg)
+![SNL Logo](https://github.com/joncox123/Cortexsys/blob/master/media/snl.jpg)
+![DOE Logo](https://github.com/joncox123/Cortexsys/blob/master/media/doe.jpg)
   ----------------------------------------------------------------------
 Introduction
 ============
