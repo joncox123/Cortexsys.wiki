@@ -2,8 +2,6 @@
 ### February, 2016
 
 ![Cortexsys Logo](https://github.com/joncox123/Cortexsys/blob/master/media/cortexsys.jpg)
-![SNL Logo](https://github.com/joncox123/Cortexsys/blob/master/media/snl.jpg)
-![DOE Logo](https://github.com/joncox123/Cortexsys/blob/master/media/doe.jpg)
   ----------------------------------------------------------------------
 Introduction
 ============
